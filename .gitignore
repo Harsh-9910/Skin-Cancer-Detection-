@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# Python backend
+backend/.venv/
+backend/data/
+__pycache__/
+*.pyc
+backend/model/weights/*
+!backend/model/weights/.gitkeep
+
+# Original source repository extraction (reference only, large)
+output/
